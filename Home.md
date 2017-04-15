@@ -2,9 +2,9 @@ A brief introduction:
 
 `repr` creates image and text format data from objects (“representations”).
 
-`IRkernel` provides the R kernel for jupyter notebooks and consoles.
+`IRkernel` provides the R kernel for Jupyter notebooks and consoles.
 
-`IRdisplay` is an user interface for going from object to a table or image displayed in jupyter notebook:
+`IRdisplay` is an interface for going from an object to a table or image displayed in a Jupyter notebook:
 
 ```
 library(IRdisplay)
